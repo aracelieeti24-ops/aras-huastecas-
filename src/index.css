@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* Definición de los Colores Originales de Caja Huastecas */
+@theme {
+  --color-huastecas-blue-dark: #142850;   /* Azul marino profundo */
+  --color-huastecas-blue-header: #1a237e; /* Azul vibrante (como en tu Figma) */
+  --color-huastecas-red: #e2231a;        /* Rojo corporativo */
+  --color-huastecas-red-dark: #b71c1c;   /* Rojo para hovers */
+}
+
+/* Configuraciones globales responsivas */
+:root {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #f3f4f6; /* Fondo gris claro */
+  color: #1f2937;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* Animación suave para el cambio de contenido */
+.animate-fadeIn {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}

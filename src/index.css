@@ -30,3 +30,28 @@ body {
   from { opacity: 0; transform: translateY(8px); }
   to { opacity: 1; transform: translateY(0); }
 }
+body {
+  font-family: 'Josefin Sans', sans-serif;
+}
+
+@keyframes fadeInOut {
+  0%   { opacity: 0; transform: translateY(20px); }
+  20%  { opacity: 1; transform: translateY(0px); }
+  80%  { opacity: 1; transform: translateY(0px); }
+  100% { opacity: 0; transform: translateY(20px); }
+}
+
+.tuni-aparecer {
+  animation: fadeInOut 4s ease-in-out infinite;
+}
+
+@keyframes asomarse {
+  0%   { transform: translateX(100%) rotate(-90deg); }
+  20%  { transform: translateX(40%) rotate(-90deg); }
+  80%  { transform: translateX(40%) rotate(-90deg); }
+  100% { transform: translateX(100%) rotate(-90deg); }
+}
+
+.tuni-asomarse {
+  animation: asomarse 5s ease-in-out infinite;
+}
